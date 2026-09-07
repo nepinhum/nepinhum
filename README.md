@@ -22,6 +22,8 @@ I primarily work with **V, C, Go, Rust, Kotlin and TypeScript**, also use Arch L
 - **[BloodicClient](https://github.com/nepinhum/BloodicClient)** — Experimental Minecraft client project written in Java.
 - **[TrollXD](https://github.com/nepinhum/TrollXD)** — PocketMine-MP plugin with a configurable user interface.
 - **[hexpeek](https://github.com/nepinhum/hexpeek)** - A tiny hex viewer written in C, for personal use.
+- **[leveldb](https://github.com/vlang/leveldb)** - LevelDB key/value database implementation in pure V.
+
 ## Technologies
 
 <p align="center">

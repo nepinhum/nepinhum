@@ -4,6 +4,9 @@ I primarily work with **V, C, Go, Rust, Kotlin and TypeScript**, also use Arch L
 
 ## Open Source
 
+- **Contributor — <a href="https://github.com/vlang/v"><img src="https://skillicons.dev/icons?i=v" width="40" /></a>**  
+  Simple, fast, safe, compiled language for developing maintainable software.
+
 - **Maintainer & Developer — [bedrock-v](https://github.com/bedrock-v)**  
   Open-source Minecraft: Bedrock Edition projects written in V.
 

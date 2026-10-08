@@ -18,8 +18,8 @@ I primarily work with **V, C, Go, Rust, Kotlin and TypeScript**, also use Arch L
   
 ## Selected Projects
 
-- **[vraknet](https://github.com/bedrock-v/raknet)** — RakNet implementation in pure V.
-- **[Packy](https://github.com/PyleMC/Packy)** — Resource pack tooling for Minecraft: Bedrock Edition, written in Go.
+- **[raknet](https://github.com/bedrock-v/raknet)** — RakNet implementation in pure V.
+- **[webrtc-v](https://github.com/bedrock-v/webrtc)** — A pure V implementation of the WebRTC protocol stack.
 - **[ved-fork](https://github.com/scheforks/ved)** - 1 MB text editor written in V with hardware accelerated text rendering. Compiles in <1s. (forked from vlang ved)
 - **[gitlife](https://github.com/nepinhum/gitlife)** — A provider independent history of your work in Git, written in V.
 - **[BloodicClient](https://github.com/nepinhum/BloodicClient)** — Experimental Minecraft client project written in Java.

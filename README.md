@@ -1,6 +1,6 @@
 ## Hi, I'm scher 👋
 
-I primarily work with **V, C, Go, Rust, Kotlin and TypeScript**, also use Arch Linux as my main development environment.
+I primarily work with **V, C, Go, Rust and TypeScript**, also use Arch Linux as my main development environment.
 
 ## Open Source
 
@@ -30,7 +30,7 @@ I primarily work with **V, C, Go, Rust, Kotlin and TypeScript**, also use Arch L
 ## Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=v,c,cpp,rust,go,kotlin,java,ts,js,php,python,mysql,postgresql,linux" alt="Technologies" />
+  <img src="https://skillicons.dev/icons?i=v,c,cpp,rust,go,ts,js,python,mysql,postgresql,linux" alt="Technologies" />
 </p>
 
 ## Outside of Code
